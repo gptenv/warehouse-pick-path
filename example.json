@@ -1,0 +1,59 @@
+{
+  "request": {
+    "start": "dock",
+    "stops": [
+      "a",
+      "b"
+    ],
+    "links": [
+      {
+        "from": "dock",
+        "to": "a",
+        "meters": 10,
+        "two_way": true
+      },
+      {
+        "from": "dock",
+        "to": "mid",
+        "meters": 2,
+        "two_way": true
+      },
+      {
+        "from": "mid",
+        "to": "a",
+        "meters": 5,
+        "two_way": true
+      },
+      {
+        "from": "a",
+        "to": "b",
+        "meters": 2,
+        "two_way": false
+      }
+    ]
+  },
+  "result": {
+    "total_meters": 9,
+    "legs": [
+      {
+        "from": "dock",
+        "to": "a",
+        "meters": 7,
+        "path": [
+          "dock",
+          "mid",
+          "a"
+        ]
+      },
+      {
+        "from": "a",
+        "to": "b",
+        "meters": 2,
+        "path": [
+          "a",
+          "b"
+        ]
+      }
+    ]
+  }
+}
